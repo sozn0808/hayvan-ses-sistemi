@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HayvanSesSistemi/HayvanSesSistemi.csproj" />
+  <Project Path="HayvanSesSistemiSinif/HayvanSesSistemiSinif.csproj" />
+</Solution>
